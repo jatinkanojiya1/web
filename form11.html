@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 Multimedia</title>
+</head>
+<body>
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>Video</h2>
+    <video width="320" height="200" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <h2>Drag and Drop</h2>
+    <div id="box" draggable="true"
+         ondragstart="event.dataTransfer.setData('text','Hello')">
+         Drag Me
+    </div>
+
+    <div ondragover="event.preventDefault()"
+         ondrop="this.innerHTML=event.dataTransfer.getData('text')"
+         style="border:2px solid black;padding:30px;">
+         Drop Here
+    </div>
+</body>
+</html>
